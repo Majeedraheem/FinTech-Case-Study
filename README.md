@@ -1,3 +1,21 @@
+# OneLedger | FinTech Research Case Study
+
+I wrote a research case study on OneLedger’s approach to blockchain interoperability and enterprise workflows. I examined the problem it aimed to address, compared approaches in the ecosystem, and proposed questions for evaluating adoption and scalability.
+
+| Area | What I researched |
+| --- | --- |
+| Business problem | How institutions exchange records and coordinate workflows such as letters of credit |
+| Technology | How interoperability and off-chain inputs could support cross-system workflows |
+| Competitive landscape | How OneLedger’s positioning compared with other interoperability approaches |
+| Evaluation | What evidence would help assess adoption, operational efficiency, and scalability |
+
+## How to interpret the findings
+
+This is a historical, source-based research exercise. The original report cites public materials and discusses proposed applications. Evaluating business impact would require independently measured adoption, transaction performance, and operating results.
+
+<details>
+<summary>Original case study and references</summary>
+
 ![OneLedger_Horizontal-Logo-3](https://user-images.githubusercontent.com/23088451/221382783-cefcb8ef-ebb4-4070-a901-e6a4537d1e98.png)
 
 
@@ -217,3 +235,5 @@ https://chain.link/whitepaper
 
 
 
+
+</details>
